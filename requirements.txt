@@ -1,0 +1,5 @@
+Django>=5.0.0
+graphene-django>=3.2.0
+uvicorn[standard]>=0.24.0
+asgiref>=3.7.0
+

@@ -1,0 +1,253 @@
+[
+  {
+    "model": "core.user",
+    "pk": 1,
+    "fields": {
+      "password": "pbkdf2_sha256$600000$dummy$dummyhash=",
+      "last_login": null,
+      "is_superuser": false,
+      "username": "hobby_user_1",
+      "first_name": "",
+      "last_name": "",
+      "email": "hobby@example.com",
+      "is_staff": false,
+      "is_active": true,
+      "date_joined": "2024-05-20T10:00:00Z",
+      "plan": "Hobby",
+      "user_id": "u_hobbyuser001abcdefghijk",
+      "created_at": "2024-05-20T10:00:00Z"
+    }
+  },
+  {
+    "model": "core.user",
+    "pk": 2,
+    "fields": {
+      "password": "pbkdf2_sha256$600000$dummy$dummyhash=",
+      "last_login": null,
+      "is_superuser": false,
+      "username": "hobby_user_2",
+      "first_name": "",
+      "last_name": "",
+      "email": "hobby2@example.com",
+      "is_staff": false,
+      "is_active": true,
+      "date_joined": "2024-05-20T10:05:00Z",
+      "plan": "Hobby",
+      "user_id": "u_hobbyuser002lmnopqrstuv",
+      "created_at": "2024-05-20T10:05:00Z"
+    }
+  },
+  {
+    "model": "core.user",
+    "pk": 3,
+    "fields": {
+      "password": "pbkdf2_sha256$600000$dummy$dummyhash=",
+      "last_login": null,
+      "is_superuser": false,
+      "username": "hobby_user_3",
+      "first_name": "",
+      "last_name": "",
+      "email": "hobby3@example.com",
+      "is_staff": false,
+      "is_active": true,
+      "date_joined": "2024-05-20T10:10:00Z",
+      "plan": "Hobby",
+      "user_id": "u_hobbyuser003wxyz012345678",
+      "created_at": "2024-05-20T10:10:00Z"
+    }
+  },
+  {
+    "model": "core.user",
+    "pk": 4,
+    "fields": {
+      "password": "pbkdf2_sha256$600000$dummy$dummyhash=",
+      "last_login": null,
+      "is_superuser": false,
+      "username": "pro_user_1",
+      "first_name": "",
+      "last_name": "",
+      "email": "pro@example.com",
+      "is_staff": false,
+      "is_active": true,
+      "date_joined": "2024-05-20T11:00:00Z",
+      "plan": "Pro",
+      "user_id": "u_prouser001abcdefghijkl",
+      "created_at": "2024-05-20T11:00:00Z"
+    }
+  },
+  {
+    "model": "core.user",
+    "pk": 5,
+    "fields": {
+      "password": "pbkdf2_sha256$600000$dummy$dummyhash=",
+      "last_login": null,
+      "is_superuser": false,
+      "username": "pro_user_2",
+      "first_name": "",
+      "last_name": "",
+      "email": "pro2@example.com",
+      "is_staff": false,
+      "is_active": true,
+      "date_joined": "2024-05-20T11:05:00Z",
+      "plan": "Pro",
+      "user_id": "u_prouser002mnopqrstuvwxyz",
+      "created_at": "2024-05-20T11:05:00Z"
+    }
+  },
+  {
+    "model": "core.deployedapp",
+    "pk": 1,
+    "fields": {
+      "app_id": "app_hobbyapp001abcdefghij",
+      "owner": 1,
+      "active": true,
+      "app_name": "hobby_app_1",
+      "deployed_at": "2024-05-20T10:05:00Z",
+      "created_at": "2024-05-20T10:05:00Z",
+      "updated_at": "2024-05-20T10:05:00Z"
+    }
+  },
+  {
+    "model": "core.deployedapp",
+    "pk": 2,
+    "fields": {
+      "app_id": "app_hobbyapp002klmnopqrstu",
+      "owner": 1,
+      "active": true,
+      "app_name": "hobby_app_2",
+      "deployed_at": "2024-05-20T10:06:00Z",
+      "created_at": "2024-05-20T10:06:00Z",
+      "updated_at": "2024-05-20T10:06:00Z"
+    }
+  },
+  {
+    "model": "core.deployedapp",
+    "pk": 3,
+    "fields": {
+      "app_id": "app_hobbyapp003vwxyz012345",
+      "owner": 2,
+      "active": true,
+      "app_name": "hobby_app_3",
+      "deployed_at": "2024-05-20T10:07:00Z",
+      "created_at": "2024-05-20T10:07:00Z",
+      "updated_at": "2024-05-20T10:07:00Z"
+    }
+  },
+  {
+    "model": "core.deployedapp",
+    "pk": 4,
+    "fields": {
+      "app_id": "app_hobbyapp0046789012345",
+      "owner": 2,
+      "active": true,
+      "app_name": "hobby_app_4",
+      "deployed_at": "2024-05-20T10:08:00Z",
+      "created_at": "2024-05-20T10:08:00Z",
+      "updated_at": "2024-05-20T10:08:00Z"
+    }
+  },
+  {
+    "model": "core.deployedapp",
+    "pk": 5,
+    "fields": {
+      "app_id": "app_hobbyapp005abcdefghij",
+      "owner": 3,
+      "active": true,
+      "app_name": "hobby_app_5",
+      "deployed_at": "2024-05-20T10:09:00Z",
+      "created_at": "2024-05-20T10:09:00Z",
+      "updated_at": "2024-05-20T10:09:00Z"
+    }
+  },
+  {
+    "model": "core.deployedapp",
+    "pk": 6,
+    "fields": {
+      "app_id": "app_hobbyapp006klmnopqrstu",
+      "owner": 3,
+      "active": false,
+      "app_name": "hobby_app_6",
+      "deployed_at": "2024-05-20T10:10:00Z",
+      "created_at": "2024-05-20T10:10:00Z",
+      "updated_at": "2024-05-20T10:10:00Z"
+    }
+  },
+  {
+    "model": "core.deployedapp",
+    "pk": 7,
+    "fields": {
+      "app_id": "app_proapp001abcdefghijkl",
+      "owner": 4,
+      "active": true,
+      "app_name": "pro_app_1",
+      "deployed_at": "2024-05-20T11:05:00Z",
+      "created_at": "2024-05-20T11:05:00Z",
+      "updated_at": "2024-05-20T11:05:00Z"
+    }
+  },
+  {
+    "model": "core.deployedapp",
+    "pk": 8,
+    "fields": {
+      "app_id": "app_proapp002mnopqrstuvwx",
+      "owner": 4,
+      "active": false,
+      "app_name": "pro_app_2",
+      "deployed_at": "2024-05-20T11:06:00Z",
+      "created_at": "2024-05-20T11:06:00Z",
+      "updated_at": "2024-05-20T11:06:00Z"
+    }
+  },
+  {
+    "model": "core.deployedapp",
+    "pk": 9,
+    "fields": {
+      "app_id": "app_proapp003yz01234567890",
+      "owner": 4,
+      "active": true,
+      "app_name": "pro_app_3",
+      "deployed_at": "2024-05-20T11:07:00Z",
+      "created_at": "2024-05-20T11:07:00Z",
+      "updated_at": "2024-05-20T11:07:00Z"
+    }
+  },
+  {
+    "model": "core.deployedapp",
+    "pk": 10,
+    "fields": {
+      "app_id": "app_proapp004abcdefghijkl",
+      "owner": 4,
+      "active": true,
+      "app_name": "pro_app_4",
+      "deployed_at": "2024-05-20T11:08:00Z",
+      "created_at": "2024-05-20T11:08:00Z",
+      "updated_at": "2024-05-20T11:08:00Z"
+    }
+  },
+  {
+    "model": "core.deployedapp",
+    "pk": 11,
+    "fields": {
+      "app_id": "app_proapp005mnopqrstuvwx",
+      "owner": 5,
+      "active": true,
+      "app_name": "pro_app_5",
+      "deployed_at": "2024-05-20T11:09:00Z",
+      "created_at": "2024-05-20T11:09:00Z",
+      "updated_at": "2024-05-20T11:09:00Z"
+    }
+  },
+  {
+    "model": "core.deployedapp",
+    "pk": 12,
+    "fields": {
+      "app_id": "app_proapp006yz01234567890",
+      "owner": 5,
+      "active": false,
+      "app_name": "pro_app_6",
+      "deployed_at": "2024-05-20T11:10:00Z",
+      "created_at": "2024-05-20T11:10:00Z",
+      "updated_at": "2024-05-20T11:10:00Z"
+    }
+  }
+]
